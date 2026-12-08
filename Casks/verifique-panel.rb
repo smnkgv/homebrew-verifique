@@ -1,12 +1,12 @@
 cask "verifique-panel" do
-  version "0.3.7"
+  version "0.3.8"
 
   on_arm do
-    sha256 "fd4df9db5c2767c50734b75dcc11d0143bd97decbd4a7d3d3b865204dbb2752b"
+    sha256 "2fc005602f3a7baf3376e7d14c9a1410c32c9451a42ddf793e28a332f4f9a27e"
     url "https://github.com/smnkgv/verifique/releases/download/v#{version}/verifique-panel-macos-arm64.dmg"
   end
   on_intel do
-    sha256 "b6667f3223f9674cc2ea53ac5f96dd80e0f84522b07b8a632109113943057c21"
+    sha256 "d7356f6a32dfad5814fe9eea7580075cbb1fd32c6139a9733eea01242062a2e4"
     url "https://github.com/smnkgv/verifique/releases/download/v#{version}/verifique-panel-macos-x64.dmg"
   end
 
